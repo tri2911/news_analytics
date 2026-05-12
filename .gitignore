@@ -1,0 +1,28 @@
+# Local secrets — both files may contain real API keys.
+# Sanitize before turning .env.example back into a public template.
+.env
+.env.example
+
+# Regenerable pipeline artifacts (intermediate state)
+data/
+
+# Rendered deliverables (now under output/)
+output/
+
+# Reference / scratch files (not part of the pipeline)
+main.py
+generate_research.sh
+report_writer_agent.py
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env.local
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

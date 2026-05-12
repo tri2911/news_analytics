@@ -1,0 +1,28 @@
+name: news_summary
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - pip:
+      - python-dotenv
+      - qdrant-client
+      - sentence-transformers
+      - trafilatura
+      - feedparser
+      - bertopic
+      - umap-learn
+      - hdbscan
+      - langchain-core
+      - langchain-community
+      - langchain-google-genai
+      - langgraph
+      - duckduckgo-search
+      - markdown
+      # Optional, for direct PDF rendering. Otherwise: open report.html in
+      # a browser → Print → Save as PDF.
+      # - weasyprint
